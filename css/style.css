@@ -1,0 +1,121 @@
+:root{
+    --bg: #F4EAD5;
+    --primary: #1B3B3A;
+    --secondary: #D8BE9F;
+    --text: #F4EAd5;
+    --muted: #6E827E;
+}
+.warm-sand{
+    color: #D8BE9F;
+}
+.cream{
+    color: #F4EAD5;
+}
+.forest-green{
+    background-color: #1B3B3A;
+}
+.font-for-heading{
+    font-family: serif;
+}
+body{
+    scroll-behavior: smooth;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: var(--bg);
+}
+
+/* navbar start  */
+nav{
+    border-bottom: 2px solid #26504e;
+}
+#brand{
+    font-size: 25px;
+    font-weight: bold;
+}
+.nav-second-text{
+    color: var(--muted);
+    font-size: 10px;
+    font-family: sans-serif;
+    letter-spacing: 2px;
+}
+.nav-link{
+    font-weight: 600;
+}
+.nav-link:hover{
+    color: #D8BE9F;
+}
+/* home start  */
+#home{
+   background-image: 
+    linear-gradient(
+      to bottom,
+      rgba(244, 234, 213, 0) 68%,
+      rgba(244, 234, 213, 0.72) 90%,
+      #F4EAD5 100%
+    ),
+    linear-gradient(
+      to right,
+      rgba(20, 51, 48, 0.92) 0%,
+      rgba(26, 63, 59, 0.65) 45%,
+      rgba(26, 63, 59, 0.12) 100%
+    ),
+    url('../images/beach.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+}
+
+#sub-heading{
+    color: #D8BE9F;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+#home-main-heading{
+    font-size: 100px;
+    color: var(--text);
+    font-weight: 400;
+    line-height: 1.02;
+    margin: 1rem 0;
+}
+#home-para{
+    color: var(--text);
+    font-weight: 500;
+    font-size: 18px;
+    font-family: sans-serif;
+}
+#btn1{
+    background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(0, 0, 0, 0.12)),
+    #246f6a;
+    color: white;
+    font-family: sans-serif;
+    border-radius: 0;
+    font-weight: bold;
+    transition: .3s ease;
+    border-radius: 5px;
+}
+#btn1:hover{
+    transform: translateY(-4px);
+}
+#btn2{
+    background-color: transparent;
+    color: #1B3B3A;
+    font-family: sans-serif;
+    border-radius: 0;
+    font-weight: bold;
+    border: 2px solid #1B3B3A;
+    transition: .3s ease-in-out;
+        border-radius: 5px;
+
+}
+#btn2:hover{
+    transform: translateY(-4px);
+    background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(0, 0, 0, 0.12)),
+    #246f6a;
+    color: white;
+    border: none;
+}
