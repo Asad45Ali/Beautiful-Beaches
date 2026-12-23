@@ -83,6 +83,19 @@ nav{
     line-height: 1.02;
     margin: 1rem 0;
 }
+@media (max-width: 480px){
+    #home-main-heading{
+        font-size: 80px;
+    }
+    #home-para{
+        font-size: 15px;
+    }
+}
+@media (max-width: 767px){
+    #zones{
+        margin-top: 200px;
+    }
+}
 #home-para{
     color: var(--text);
     font-weight: 500;
@@ -180,23 +193,64 @@ nav{
 }
 
 /* gallery-start */
-#gallery-img{
-    width: 265px;
+.gallery-img{
+    width: 100%;
     height: 215px;
+    object-fit: cover;
     border-radius: 20px;
+    display: block;
     transition: .3s ease-in-out;
 }
-#gallery-img:hover{
+.gallery-img:hover{
     transform: scale(1.02);
     filter: brightness(1.1);
 }
 
 /* travel start  */
+#travel{
+    margin-top: 110px;
+}
 #travel-h{
     color: var(--primary);
 }
 #travel-boxes{
     border-radius: 20px;
+    border: 1px solid var(--secondary);
+    background: linear-gradient(135deg, #dbb991 0%,  #FCF7EE 25%, #FCF7EE 50%, #FCF7EE 100%);
+
+}
+
+/* about start  */
+#about{
+    margin-top: 110px;
+}
+#about-h1{
+    color: var(--primary);
+    font-size: 50px;
+}
+#about-para{
+    font-size: 15px;
+    color: var(--muted);
+    font-weight: 400;
+}
+#about-box{
+     border-radius: 20px;
+    border: 1px solid var(--secondary);
+    background: linear-gradient(135deg, #dbb991 0%,  #FCF7EE 25%, #FCF7EE 50%, #FCF7EE 100%);
+
+}
+#about-h5{
+    color: var(--primary);
+}
+#about-icons{
+    color: var(--primary);
+    font-size: 20px;
+}
+
+/* contact us start  */
+
+#contact-box{
+     border-radius: 20px;
     border: 1px solid var(--secondary);
     background: linear-gradient(135deg, #dbb991 0%,  #FCF7EE 25%, #FCF7EE 50%, #FCF7EE 100%);
 
