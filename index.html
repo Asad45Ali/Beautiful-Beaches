@@ -384,7 +384,7 @@
 
   <!-- about us start -->
   <section id="about">
-    <div class="container mt-5">
+    <div class="container mt-5 mb-4">
       <div class="row">
         <div class="col-lg-6 col-md-6 col-sm-12">
           <div id="sub-heading">WHO ARE WE</div>
@@ -404,7 +404,7 @@
 
               <div class="row">
                 <div class="col-6">
-                 <i id="about-icons" class="bi bi-crosshair"></i>
+                  <i id="about-icons" class="bi bi-crosshair"></i>
                   <br>
                   <h5 id="about-h5" class="font-for-heading">Explore</h5>
                   <p id="about-para" class="mb-4">Browse beaches by zone.</p>
@@ -441,29 +441,83 @@
     </div>
   </section>
 
-<!-- contact us start  -->
-<!-- 
-  <section id="contact">
-    <div class="container mt-5">
-      <div class="row">
-        <div class="col-lg-6 col-md-12">
-          <h3 id="sub-heading" class="mt-5">WE'D LOVE TO HEAR FROM YOU</h3>
-          <h1 id="about-h1" class="font-for-heading">Feedback <span class="bi" style="font-style: normal; font-weight: bold;">&amp;</span> <br> Queries</h1>
-          <p id="about-para">Have a question, suggestion or a beach we should feature? <br> Send a message using the form.</p>
-        </div>
-        <div class="col-lg-6 col-md-12">
-            <div id="contact-box">
-               <div class="d-flex gap-2">
+  <!-- contact us start  -->
 
-            <input id="username" type="text" placeholder="Your Name" class="contact-input form-control mt-3">
-            <input id="useremail" type="text" placeholder="Email Address" class="contact-input form-control mt-3">
+  <section id="contact">
+    <div class="container mt-5 mb-4">
+      <div class="row">
+        <div class="col-lg-5 col-md-12">
+          <h3 id="sub-heading" class="mt-5">WE'D LOVE TO HEAR FROM YOU</h3>
+          <h1 id="about-h1" class="font-for-heading">Feedback <span class="bi"
+              style="font-style: normal; font-weight: bold;">&amp;</span> <br> Queries</h1>
+          <p id="about-para">Have a question, suggestion or a beach we should feature? <br> Send a message using the
+            form.</p>
+        </div>
+        <div class="col-lg-7 col-md-12">
+          <div id="contact-box">
+            <div class="container">
+
+            <div class="container">
+
+            <div class="d-flex gap-2">
+
+              <div class="w-50">
+                <label for="username" class="form-label mt-3">Your Name</label>
+                <input id="username" type="text" placeholder="Enter your name" class="contact-input form-control">
+              </div>
+
+              <div class="w-50">
+                <label for="useremail" class="form-label mt-3">Email Address</label>
+                <input id="useremail" type="email" placeholder="Enter your email" class="contact-input form-control">
+              </div>
+
+            </div>
+            <label for="messagetype" class="form-label mt-3">Message Type</label>
+            <select id="messagetype" class="form-control">
+              <option>Feedback</option>
+              <option>Beach information query</option>
+              <option>Travel / advertisement enquiry</option>
+              <option>Other</option>
+            </select>
+            <label for="usermessage" class="form-label mt-3">Your message</label>
+            <textarea id="usermessage" rows="4" class="form-control" placeholder="Write Your Message Here..."></textarea>
+            <button id="btn1" class="btn mt-3 py-3 px-3 mb-3" onclick="senddata()"> Submit message <i class="bi bi-arrow-up-right"></i></button>
+
+
           </div>
             </div>
+
+            </div>
+        
         </div>
       </div>
     </div>
   </section>
-  <body> -->
+
+<!-- queries start  -->
+  <section id="queries">
+    <div class="container mt-5 mb-4">
+      <div id="queries-box">
+        <div class="container py-4 px-4">
+
+        <div class="row">
+          <div class="col-lg-5 col-md-12">
+            <h3 id="sub-heading">GET IN TOUCH</h3>
+            <h1 id="queries-h1" class="font-for-heading">Let's talk coastlines.</h1>
+            <p id="queries-para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus voluptatibus iusto voluptates omnis mollitia neque modi, enim commodi.
+
+</p>
+          </div>
+          <div id="queries-info" class="col-lg-2 col-md-4 col-sm-12"> <h3 id="queries-h3">Email</h3> <p id="queries-para">bbeaches@gmail.com</p> </div>
+          <div id="queries-info" class="col-lg-2 col-md-4 col-sm-12"> <h3 id="queries-h3">Phone</h3> <p id="queries-para">0300 1234567</p> </div>
+          <div id="queries-info" class="col-lg-3 col-md-4 col-sm-12"> <h3 id="queries-h3">Address</h3> <p id="queries-para">Your Office Address, Karachi, Pakistan</p> </div>
+        </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <body>
 
     <!-- Bootstrap JavaScript Bundle (includes Popper) -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
