@@ -73,16 +73,16 @@
     </p>
 
     <div class="d-flex align-items-center justify-content-center gap-3">
-      <button id="zones-btn" class="btn px-3 py-2">All zones</button>
-      <button id="zones-btn" class="btn px-3 py-2">East</button>
-      <button id="zones-btn" class="btn px-3 py-2">North</button>
-      <button id="zones-btn" class="btn px-3 py-2">West</button>
-      <button id="zones-btn" class="btn px-3 py-2">South</button>
+      <button id="all-btn" class="zones-btn btn px-3 py-2">All zones</button>
+      <button id="east-btn" class="zones-btn btn px-3 py-2">East</button>
+      <button id="north-btn" class="zones-btn btn px-3 py-2">North</button>
+      <button id="west-btn" class="zones-btn btn px-3 py-2">West</button>
+      <button id="south-btn" class="zones-btn btn px-3 py-2">South</button>
     </div>
     <div class="container mt-2">
       <div class="row">
 
-        <div class="col-lg-4 col-md-6 col-sm-12 col-12 mt-3">
+        <div class="col-lg-4 col-md-6 col-sm-12 col-12 mt-3 zone-item east" >
           <div id="zones-card" class="card">
 
             <img id="zone-img" src="./images/palm-bay.jpg" alt="palm bay">
@@ -116,10 +116,10 @@
             </div>
           </div>
         </div>
-        <div class="col-lg-4 col-md-6 col-sm-12 col-12 mt-3">
+        <div class="col-lg-4 col-md-6 col-sm-12 col-12 mt-3 zone-item north" >
           <div id="zones-card" class="card">
 
-            <img id="zone-img" src="./images/silver-tide.jpg" alt="palm bay">
+            <img id="zone-img" src="./images/silver-tide.jpg" alt="silver tide">
             <div class="container">
               <h4 id="sub-heading" class="mt-2">NORTH ZONE</h4>
               <h3 id="zone-card-head" class="font-for-heading">Silver Tide
@@ -156,10 +156,10 @@
             </div>
           </div>
         </div>
-        <div class="col-lg-4 col-md-6 col-sm-12 col-12 mt-3">
+        <div class="col-lg-4 col-md-6 col-sm-12 col-12 mt-3 zone-item west" >
           <div id="zones-card" class="card">
 
-            <img id="zone-img" src="./images/coral-point.jpg" alt="palm bay">
+            <img id="zone-img" src="./images/coral-point.jpg" alt="coral point">
             <div class="container">
               <h4 id="sub-heading" class="mt-2">WEST ZONE</h4>
               <h3 id="zone-card-head" class="font-for-heading">Coral Point</h3>
@@ -190,10 +190,10 @@
             </div>
           </div>
         </div>
-        <div class="col-lg-4 col-md-6 col-sm-12 col-12 mt-3">
+        <div class="col-lg-4 col-md-6 col-sm-12 col-12 mt-3 zone-item south" >
           <div id="zones-card" class="card">
 
-            <img id="zone-img" src="./images/lagoon-escape.jpg" alt="palm bay">
+            <img id="zone-img" src="./images/lagoon-escape.jpg" alt="lagoon escape">
             <div class="container">
               <h4 id="sub-heading" class="mt-2">SOUTH ZONE</h4>
               <h3 id="zone-card-head" class="font-for-heading">Lagoon Escape</h3>
@@ -224,10 +224,10 @@
             </div>
           </div>
         </div>
-        <div class="col-lg-4 col-md-6 col-sm-12 col-12 mt-3">
+        <div class="col-lg-4 col-md-6 col-sm-12 col-12 mt-3 zone-item east" >
           <div id="zones-card" class="card">
 
-            <img id="zone-img" src="./images/hidden-cove.jpg" alt="palm bay">
+            <img id="zone-img" src="./images/hidden-cove.jpg" alt="hidden cove">
             <div class="container">
               <h4 id="sub-heading" class="mt-2">EAST ZONE</h4>
               <h3 id="zone-card-head" class="font-for-heading">Hidden Cove</h3>
@@ -258,10 +258,10 @@
             </div>
           </div>
         </div>
-        <div class="col-lg-4 col-md-6 col-sm-12 col-12 mt-3">
+        <div class="col-lg-4 col-md-6 col-sm-12 col-12 mt-3 zone-item south" >
           <div id="zones-card" class="card">
 
-            <img id="zone-img" src="./images/golden-dunes.jpg" alt="palm bay">
+            <img id="zone-img" src="./images/golden-dunes.jpg" alt="golden dunes">
             <div class="container">
               <h4 id="sub-heading" class="mt-2">SOUTH ZONE</h4>
               <h3 id="zone-card-head" class="font-for-heading">Golden Dunes
@@ -320,7 +320,7 @@
         </div>
       </div>
 
-      <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+      <div class="col-lg-3 col-md-4 col-sm-6 col-12" >
         <div class="g-2 mt-3">
 
           <img src="./images/silver-tide.jpg" alt="" class="gallery-img">
@@ -517,6 +517,46 @@
       </div>
     </div>
   </section>
+
+  <!-- footer start  -->
+
+  <footer id="footer" class="forest-green mt-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-5 col-12">
+          <h2 id="footer-h1" class="mb-3"><span class="font-for-heading cream">COAST</span><span
+        class="warm-sand font-for-heading">LINE</span></h2>
+        
+        <p id="footer-p">Discover beaches. Find your horizon.</p>
+        <p id="footer-p">© 2026 Coastline Beach Discovery Portal.</p>
+        </div>
+        <div class="col-lg-2 col-6">
+          <h6 class="warm-sand">Explore</h6>
+          <a href="#zones" id="footer-a">Beach zones</a>
+          <br>
+          <a href="#gallery" id="footer-a">Gallery</a>
+          <br>
+          <a href="#travel" id="footer-a">Travel partners</a>
+        </div>
+        <div class="col-lg-2 col-6">
+          <h6 class="warm-sand">Information</h6>
+          <a href="#about" id="footer-a">About us</a>
+          <br>
+          <a href="#queries" id="footer-a">Queries</a>
+          <br>
+          <a href="#contact" id="footer-a">Conatct us</a>
+        </div>
+        <div class="col-lg-3 col-12">
+          <h6 class="warm-sand">Site map</h6>
+          <p class="cream">
+              Home · Explore Zones · Gallery · About us · Queries · Contact Us
+            </p>
+        </div>
+        <hr class="text-success">
+      </div>
+    </div>
+
+  </footer>
   <body>
 
     <!-- Bootstrap JavaScript Bundle (includes Popper) -->
@@ -529,6 +569,8 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"
       integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF"
       crossorigin="anonymous"></script>
+<script src="https://code.jquery.com/jquery-4.1.0.js" integrity="sha256-P4IlcYIfOn3YB0zga4ZJhrt/OdwjOrKSQsdxQykVcM4=" crossorigin="anonymous"></script>
+      <script src="./js/new.js"></script>
   </body>
 
 </html>

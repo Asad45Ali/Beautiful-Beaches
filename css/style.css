@@ -132,11 +132,11 @@ nav {
 
 #btn2 {
     background-color: transparent;
-    color: #1B3B3A;
+    color: var(--primary);
     font-family: sans-serif;
     border-radius: 0;
     font-weight: bold;
-    border: 2px solid #1B3B3A;
+    border: 2px solid var(--primary);
     transition: .3s ease-in-out;
     border-radius: 5px;
 
@@ -173,14 +173,14 @@ nav {
     font-size: 18px;
 }
 
-#zones-btn {
+.zones-btn {
     border-radius: 30px;
     border: 1px solid var(--muted);
     font-family: sans-serif;
     color: var(--primary);
 }
 
-#zones-btn:hover {
+.zones-btn:hover {
     background-color: var(--primary);
     color: var(--text);
     border: 1px solid var(--primary);
@@ -330,4 +330,18 @@ nav {
     justify-content: center;
     display: flex;
     flex-direction: column;
+}
+/* footer start  */
+#footer {
+    margin-top: 80px !important;
+}
+#footer-p{
+    color: var(--bg);
+    font-family: sans-serif;
+    font-size: 14px;
+}
+#footer-a{
+    font-style: none;
+    color: var(--bg);
+    text-decoration: none;
 }
